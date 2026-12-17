@@ -3,7 +3,7 @@ using CommunityToolkit.Mvvm.Messaging;
 
 namespace profgyuri.Common;
 
-public abstract partial class ViewModelBase : ObservableObject, IInitializeAsync, IDisposable
+public partial class ViewModelBase : ObservableObject, IInitializeAsync, IDisposable
 {
     private int _isInitialized;
     private int _isDisposed;
