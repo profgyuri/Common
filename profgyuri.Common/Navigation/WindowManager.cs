@@ -26,7 +26,7 @@ public class WindowManager : IWindowManager
         var viewModel = _serviceProvider.GetRequiredService<TWindowViewModelBase>();
         var view = _viewRegistry.Resolve<TWindowViewModelBase>();
         
-        var window = (Window)ActivatorUtilities.CreateInstance(_serviceProvider, view, viewModel);
+        var window = (Window)ActivatorUtilities.CreateInstance(_serviceProvider, view);
         await viewModel.EnsureInitializedAsync(ct);
         window.DataContext = viewModel;
         
