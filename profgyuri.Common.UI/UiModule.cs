@@ -8,6 +8,7 @@ namespace profgyuri.Common.UI;
 
 public class UiModule : IModule
 {
+    // optional
     public string Name { get; } = "UiModule";
     public void RegisterServices(IServiceCollection services)
     {

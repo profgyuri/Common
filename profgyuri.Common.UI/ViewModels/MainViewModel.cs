@@ -11,6 +11,10 @@ public partial class MainViewModel : WindowViewModelBase
     public MainViewModel(INavigationService navigationService, NavigationState navigationState, IMessenger messenger) : 
         base(navigationService, navigationState, messenger)
     {
+        RegisterMessage<MainViewModel>(_ =>
+        {
+            // do something
+        });
     }
 
     public override async Task InitializeAsync(CancellationToken cancellationToken = default)
