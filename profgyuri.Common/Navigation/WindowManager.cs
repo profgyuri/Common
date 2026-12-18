@@ -21,15 +21,17 @@ public class WindowManager : IWindowManager
         window.Show();
     }
 
-    public async Task<Window> GetWindowAsync<TWindowViewModelBase>(CancellationToken ct = default) where TWindowViewModelBase : WindowViewModelBase
+    public Task<Window> GetWindowAsync<TWindowViewModelBase>(CancellationToken ct = default) where TWindowViewModelBase : WindowViewModelBase
     {
         var viewModel = _serviceProvider.GetRequiredService<TWindowViewModelBase>();
         var view = _viewRegistry.Resolve<TWindowViewModelBase>();
         
         var window = (Window)ActivatorUtilities.CreateInstance(_serviceProvider, view);
-        await viewModel.EnsureInitializedAsync(ct);
         window.DataContext = viewModel;
+#pragma warning disable CS4014
+        viewModel.EnsureInitializedAsync(ct);
+#pragma warning restore CS4014
         
-        return window;
+        return Task.FromResult(window);
     }
 }
