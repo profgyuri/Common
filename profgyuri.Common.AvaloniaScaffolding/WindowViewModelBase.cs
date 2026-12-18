@@ -2,9 +2,9 @@ using System.ComponentModel;
 using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
 using CommunityToolkit.Mvvm.Messaging;
-using profgyuri.Common.Navigation;
+using profgyuri.Common.AvaloniaScaffolding.Navigation;
 
-namespace profgyuri.Common;
+namespace profgyuri.Common.AvaloniaScaffolding;
 
 public abstract partial class WindowViewModelBase : ViewModelBase
 {

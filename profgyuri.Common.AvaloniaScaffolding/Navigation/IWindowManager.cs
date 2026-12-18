@@ -1,6 +1,6 @@
 using Avalonia.Controls;
 
-namespace profgyuri.Common.Navigation;
+namespace profgyuri.Common.AvaloniaScaffolding.Navigation;
 
 public interface IWindowManager
 {

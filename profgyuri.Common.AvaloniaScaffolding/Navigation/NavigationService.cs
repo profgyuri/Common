@@ -1,6 +1,6 @@
 using Microsoft.Extensions.DependencyInjection;
 
-namespace profgyuri.Common.Navigation;
+namespace profgyuri.Common.AvaloniaScaffolding.Navigation;
 
 /// <summary>
 /// Performs asynchronous VM-first navigation.

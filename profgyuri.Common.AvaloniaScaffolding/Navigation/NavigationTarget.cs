@@ -1,4 +1,4 @@
-namespace profgyuri.Common.Navigation;
+namespace profgyuri.Common.AvaloniaScaffolding.Navigation;
 
 /// <summary>
 /// Represents a resolved navigation target.

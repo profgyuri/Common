@@ -1,7 +1,8 @@
 using System.Threading;
 using System.Threading.Tasks;
 using CommunityToolkit.Mvvm.Messaging;
-using profgyuri.Common.Navigation;
+using profgyuri.Common.AvaloniaScaffolding;
+using profgyuri.Common.AvaloniaScaffolding.Navigation;
 
 namespace profgyuri.Common.UI.ViewModels;
 

@@ -1,7 +1,7 @@
 using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Messaging;
 
-namespace profgyuri.Common;
+namespace profgyuri.Common.AvaloniaScaffolding;
 
 public partial class ViewModelBase : ObservableObject, IInitializeAsync, IDisposable
 {

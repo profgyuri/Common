@@ -1,6 +1,6 @@
 using System.Collections.Concurrent;
 
-namespace profgyuri.Common.Navigation;
+namespace profgyuri.Common.AvaloniaScaffolding.Navigation;
 
 /// <summary>
 /// Stores route-to-view model mappings.

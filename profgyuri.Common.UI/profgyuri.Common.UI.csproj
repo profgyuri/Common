@@ -26,6 +26,6 @@
     </ItemGroup>
 
     <ItemGroup>
-      <ProjectReference Include="..\profgyuri.Common\profgyuri.Common.csproj" />
+      <ProjectReference Include="..\profgyuri.Common.AvaloniaScaffolding\profgyuri.Common.AvaloniaScaffolding.csproj" />
     </ItemGroup>
 </Project>

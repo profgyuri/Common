@@ -2,5 +2,5 @@
   <Folder Name="/test/">
     <Project Path="profgyuri.Common.UI/profgyuri.Common.UI.csproj" />
   </Folder>
-  <Project Path="profgyuri.Common/profgyuri.Common.csproj" />
+  <Project Path="profgyuri.Common.AvaloniaScaffolding\profgyuri.Common.AvaloniaScaffolding.csproj" />
 </Solution>

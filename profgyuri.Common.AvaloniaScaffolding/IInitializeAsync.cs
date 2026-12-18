@@ -1,4 +1,4 @@
-namespace profgyuri.Common;
+namespace profgyuri.Common.AvaloniaScaffolding;
 
 /// <summary>
 /// Defines asynchronous initialization for view models or services.

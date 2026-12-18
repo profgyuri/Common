@@ -2,9 +2,9 @@ using Avalonia;
 using Avalonia.Controls.ApplicationLifetimes;
 using Avalonia.Markup.Xaml;
 using Microsoft.Extensions.DependencyInjection;
-using profgyuri.Common.Navigation;
+using profgyuri.Common.AvaloniaScaffolding;
+using profgyuri.Common.AvaloniaScaffolding.Navigation;
 using profgyuri.Common.UI.ViewModels;
-using profgyuri.Common.UI.Views;
 
 namespace profgyuri.Common.UI;
 

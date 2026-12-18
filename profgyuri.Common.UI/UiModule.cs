@@ -1,5 +1,6 @@
 using Microsoft.Extensions.DependencyInjection;
-using profgyuri.Common.Navigation;
+using profgyuri.Common.AvaloniaScaffolding;
+using profgyuri.Common.AvaloniaScaffolding.Navigation;
 using profgyuri.Common.UI.ViewModels;
 using profgyuri.Common.UI.Views;
 

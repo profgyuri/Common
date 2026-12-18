@@ -1,6 +1,6 @@
 using System.Reflection;
 
-namespace profgyuri.Common;
+namespace profgyuri.Common.AvaloniaScaffolding;
 
 /// <summary>
 /// Stores discovered modules and provides discovery helpers.

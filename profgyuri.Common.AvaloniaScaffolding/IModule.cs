@@ -1,7 +1,7 @@
 using Microsoft.Extensions.DependencyInjection;
-using profgyuri.Common.Navigation;
+using profgyuri.Common.AvaloniaScaffolding.Navigation;
 
-namespace profgyuri.Common;
+namespace profgyuri.Common.AvaloniaScaffolding;
 
 /// <summary>
 /// Defines a composable MVVM module.

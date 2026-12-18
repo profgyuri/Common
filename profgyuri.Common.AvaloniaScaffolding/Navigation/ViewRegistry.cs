@@ -1,4 +1,4 @@
-namespace profgyuri.Common.Navigation;
+namespace profgyuri.Common.AvaloniaScaffolding.Navigation;
 
 public class ViewRegistry : IViewRegistry
 {

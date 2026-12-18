@@ -1,4 +1,4 @@
-namespace profgyuri.Common.Navigation;
+namespace profgyuri.Common.AvaloniaScaffolding.Navigation;
 
 /// <summary>
 /// Defines route registration and lookup for view model navigation.
