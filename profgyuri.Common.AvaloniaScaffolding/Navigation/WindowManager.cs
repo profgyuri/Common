@@ -1,3 +1,4 @@
+using Avalonia;
 using Avalonia.Controls;
 using Microsoft.Extensions.DependencyInjection;
 
@@ -14,11 +15,23 @@ public class WindowManager : IWindowManager
         _viewRegistry = viewRegistry;
     }
 
-    public async Task OpenWindowAsync<TWindowViewModelBase>(CancellationToken ct = default) where TWindowViewModelBase : WindowViewModelBase
+    public async Task OpenWindowAsync<TWindowViewModelBase>(bool isModal = false, Window? parentWindow = null, CancellationToken ct = default) where TWindowViewModelBase : WindowViewModelBase
     {
         var window = await GetWindowAsync<TWindowViewModelBase>(ct);
         
-        window.Show();
+        if (isModal)
+        {
+            if (parentWindow is null)
+            {
+                throw new ArgumentNullException(nameof(parentWindow), "Parent window cannot be null when opening a modal window.");
+            }
+            
+            await window.ShowDialog(parentWindow);
+        }
+        else
+        {
+            window.Show();
+        }
     }
 
     public Task<Window> GetWindowAsync<TWindowViewModelBase>(CancellationToken ct = default) where TWindowViewModelBase : WindowViewModelBase
